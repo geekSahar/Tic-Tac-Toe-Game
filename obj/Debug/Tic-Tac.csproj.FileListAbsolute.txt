@@ -1,0 +1,11 @@
+C:\Users\HP\source\repos\Tic-Tac\bin\Debug\Tic-Tac.exe.config
+C:\Users\HP\source\repos\Tic-Tac\bin\Debug\Tic-Tac.exe
+C:\Users\HP\source\repos\Tic-Tac\bin\Debug\Tic-Tac.pdb
+C:\Users\HP\source\repos\Tic-Tac\obj\Debug\Tic-Tac.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Tic-Tac\obj\Debug\Tic_Tac.Form1.resources
+C:\Users\HP\source\repos\Tic-Tac\obj\Debug\Tic_Tac.Properties.Resources.resources
+C:\Users\HP\source\repos\Tic-Tac\obj\Debug\Tic-Tac.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\Tic-Tac\obj\Debug\Tic-Tac.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Tic-Tac\obj\Debug\Tic-Tac.exe
+C:\Users\HP\source\repos\Tic-Tac\obj\Debug\Tic-Tac.pdb
+C:\Users\HP\source\repos\Tic-Tac\obj\Debug\Tic-Tac.exe.config
